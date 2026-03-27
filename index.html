@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maa Saraswati Dental Clinic | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        clinic: {
+                            primary: '#0f4c5c',
+                            secondary: '#5f9ea0',
+                            accent: '#e9c46a',
+                            bg: '#fdfcf9',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .section-padding {
+            padding: 5rem 1.5rem;
+        }
+        @media (min-width: 768px) {
+            .section-padding {
+                padding: 5rem 3rem;
+            }
+        }
+        @media (min-width: 1024px) {
+            .section-padding {
+                padding: 5rem 6rem;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans bg-clinic-bg text-gray-900">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glass">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex flex-col">
+                <span class="text-xl font-serif font-bold tracking-tight text-clinic-primary leading-tight">
+                    Maa Saraswati
+                </span>
+                <span class="text-xs uppercase tracking-widest text-clinic-secondary font-medium">
+                    Dental Clinic
+                </span>
+            </div>
+
+            <!-- Desktop Nav -->
+            <div class="hidden md:flex items-center gap-8">
+                <a href="#about" class="text-sm font-medium hover:text-clinic-secondary transition-colors">About</a>
+                <a href="#services" class="text-sm font-medium hover:text-clinic-secondary transition-colors">Services</a>
+                <a href="#reviews" class="text-sm font-medium hover:text-clinic-secondary transition-colors">Reviews</a>
+                <a href="#contact" class="text-sm font-medium hover:text-clinic-secondary transition-colors">Contact</a>
+                <a href="tel:09816458110" class="bg-clinic-primary text-white px-6 py-2.5 rounded-full text-sm font-medium hover:bg-opacity-90 transition-all flex items-center gap-2">
+                    <i data-lucide="phone" class="w-4 h-4"></i>
+                    Call Now
+                </a>
+            </div>
+
+            <!-- Mobile Toggle -->
+            <button id="menu-toggle" class="md:hidden text-clinic-primary">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Nav -->
+        <div id="mobile-menu" class="hidden md:hidden absolute top-20 left-0 right-0 bg-white border-b border-gray-100 p-6 flex flex-col gap-4 shadow-xl">
+            <a href="#about" class="text-lg font-serif font-medium mobile-link">About</a>
+            <a href="#services" class="text-lg font-serif font-medium mobile-link">Services</a>
+            <a href="#reviews" class="text-lg font-serif font-medium mobile-link">Reviews</a>
+            <a href="#contact" class="text-lg font-serif font-medium mobile-link">Contact</a>
+            <a href="tel:09816458110" class="bg-clinic-primary text-white px-6 py-4 rounded-xl text-center font-medium flex items-center justify-center gap-2">
+                <i data-lucide="phone" class="w-5 h-5"></i>
+                Call 098164 58110
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center pt-20 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://picsum.photos/seed/dharamsala/1920/1080?blur=4" alt="Dharamsala landscape" class="w-full h-full object-cover opacity-20" referrerPolicy="no-referrer">
+            <div class="absolute inset-0 bg-gradient-to-b from-clinic-bg/50 via-clinic-bg to-clinic-bg"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center relative z-10">
+            <div class="flex flex-col gap-6">
+                <div class="inline-flex items-center gap-2 bg-clinic-secondary/10 text-clinic-primary px-4 py-2 rounded-full text-sm font-semibold tracking-wide uppercase">
+                    <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    4.9 Rated Dental Care in Mcleodganj
+                </div>
+                
+                <h1 class="text-6xl md:text-8xl font-serif font-bold text-clinic-primary leading-[0.9] tracking-tight">
+                    Modern Care, <br>
+                    <span class="italic font-light text-clinic-secondary">Gentle Touch.</span>
+                </h1>
+                
+                <p class="text-lg text-gray-600 max-w-lg leading-relaxed">
+                    Experience world-class dentistry in the heart of the Himalayas. 
+                    Led by Dr. Sandeep Verma with 9+ years of expertise and modern equipment.
+                </p>
+
+                <div class="flex flex-wrap gap-4 mt-4">
+                    <a href="tel:09816458110" class="bg-clinic-primary text-white px-8 py-4 rounded-full font-medium hover:scale-105 transition-transform flex items-center gap-2 shadow-lg shadow-clinic-primary/20">
+                        Book Appointment
+                        <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                    </a>
+                    <a href="#services" class="border border-clinic-primary text-clinic-primary px-8 py-4 rounded-full font-medium hover:bg-clinic-primary hover:text-white transition-all">
+                        Our Services
+                    </a>
+                </div>
+
+                <div class="flex items-center gap-6 mt-8 pt-8 border-t border-gray-200">
+                    <div class="flex flex-col">
+                        <span class="text-2xl font-serif font-bold text-clinic-primary">9+ Years</span>
+                        <span class="text-xs uppercase tracking-widest text-gray-400 font-semibold">Experience</span>
+                    </div>
+                    <div class="w-px h-10 bg-gray-200"></div>
+                    <div class="flex flex-col">
+                        <span class="text-2xl font-serif font-bold text-clinic-primary">171+</span>
+                        <span class="text-xs uppercase tracking-widest text-gray-400 font-semibold">Reviews</span>
+                    </div>
+                    <div class="w-px h-10 bg-gray-200"></div>
+                    <div class="flex flex-col">
+                        <span class="text-2xl font-serif font-bold text-clinic-primary">Modern</span>
+                        <span class="text-xs uppercase tracking-widest text-gray-400 font-semibold">Equipment</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative">
+                <div class="aspect-[4/5] rounded-[40px] overflow-hidden shadow-2xl relative z-10 border-8 border-white">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweq4785FrGZKURDA_caj3rbXwFrpMaeRTdUN7nQwnOFk8SfDqnQ9ggqs3_Wt8rZsNeNj6r4mNzwd_GEQ1f8JTIGM57dBXHNbysOvibPCcsr2XrQVsED6uTY-1d63Hi3TFloTAEFJjw=s1360-w1360-h1020-rw" alt="Maa Saraswati Dental Clinic Interior" class="w-full h-full object-cover" referrerPolicy="no-referrer">
+                </div>
+                
+                <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-3xl shadow-xl z-20 flex items-center gap-4 border border-gray-100">
+                    <div class="w-12 h-12 bg-clinic-accent rounded-full flex items-center justify-center text-white">
+                        <i data-lucide="map-pin" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <p class="text-xs font-bold uppercase tracking-widest text-gray-400">Location</p>
+                        <p class="text-sm font-semibold text-clinic-primary">Jogiwara, Mcleodganj</p>
+                    </div>
+                </div>
+
+                <div class="absolute -top-6 -right-6 bg-clinic-primary p-6 rounded-3xl shadow-xl z-20 text-white border border-white/20">
+                    <p class="text-xs font-bold uppercase tracking-widest opacity-70">Open Hours</p>
+                    <p class="text-sm font-semibold">9:30 AM - 7:00 PM</p>
+                    <p class="text-[10px] opacity-50 mt-1">Sunday - Sunday</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding bg-white">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-20 items-center">
+            <div class="relative">
+                <div class="aspect-square rounded-[60px] overflow-hidden shadow-2xl relative z-10">
+                    <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepGv0H-qNVc-u22EFLNBEWcCRwtSJpDEljCytTjOU3XBZywCU4uV3sGYK3nWOKet7RREZFp6XRCDgjcjOrWR-P2Ew__G8wJaXq5GiK_C0lCoCx7sjSrzq2tIJ1jr3K5w9pQY3Oq=s1360-w1360-h1020-rw" alt="Maa Saraswati Dental Clinic Entrance" class="w-full h-full object-cover" referrerPolicy="no-referrer">
+                </div>
+                <div class="absolute -bottom-10 -right-10 w-64 h-64 bg-clinic-secondary/10 rounded-full -z-0 blur-3xl"></div>
+                <div class="absolute -top-10 -left-10 w-64 h-64 bg-clinic-accent/10 rounded-full -z-0 blur-3xl"></div>
+            </div>
+
+            <div class="flex flex-col gap-8">
+                <div class="flex flex-col gap-4">
+                    <span class="text-xs font-bold uppercase tracking-widest text-clinic-secondary">About the Clinic</span>
+                    <h2 class="text-5xl md:text-6xl font-serif font-bold text-clinic-primary leading-tight">
+                        A Legacy of <br>
+                        <span class="italic font-light text-clinic-secondary">Healthy Smiles.</span>
+                    </h2>
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        Maa Saraswati Dental Clinic is located in Jogiwara, Mcleodganj, standing close to the famous Illiterati Cafe. 
+                        Run by <span class="font-bold text-clinic-primary">Dr. Sandeep Verma</span>, our clinic is dedicated to providing 
+                        comprehensive dental care using the latest technology and techniques.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-2 gap-8">
+                    <div class="flex flex-col gap-3 group">
+                        <div class="w-12 h-12 bg-clinic-primary/5 text-clinic-primary rounded-2xl flex items-center justify-center group-hover:bg-clinic-primary group-hover:text-white transition-all duration-300">
+                            <i data-lucide="award" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-serif font-bold text-xl text-clinic-primary">9+ Years Experience</h3>
+                        <p class="text-sm text-gray-500 leading-snug">Expert care by Dr. Sandeep Verma.</p>
+                    </div>
+                    <div class="flex flex-col gap-3 group">
+                        <div class="w-12 h-12 bg-clinic-primary/5 text-clinic-primary rounded-2xl flex items-center justify-center group-hover:bg-clinic-primary group-hover:text-white transition-all duration-300">
+                            <i data-lucide="users" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-serif font-bold text-xl text-clinic-primary">Specialized Dentist</h3>
+                        <p class="text-sm text-gray-500 leading-snug">Expertise in modern dental treatments.</p>
+                    </div>
+                    <div class="flex flex-col gap-3 group">
+                        <div class="w-12 h-12 bg-clinic-primary/5 text-clinic-primary rounded-2xl flex items-center justify-center group-hover:bg-clinic-primary group-hover:text-white transition-all duration-300">
+                            <i data-lucide="heart" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-serif font-bold text-xl text-clinic-primary">Gentle Care</h3>
+                        <p class="text-sm text-gray-500 leading-snug">Patient-centric approach for all ages.</p>
+                    </div>
+                    <div class="flex flex-col gap-3 group">
+                        <div class="w-12 h-12 bg-clinic-primary/5 text-clinic-primary rounded-2xl flex items-center justify-center group-hover:bg-clinic-primary group-hover:text-white transition-all duration-300">
+                            <i data-lucide="check-circle-2" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="font-serif font-bold text-xl text-clinic-primary">Modern Equipment</h3>
+                        <p class="text-sm text-gray-500 leading-snug">Equipped with all modern dental tools.</p>
+                    </div>
+                </div>
+
+                <div class="p-8 bg-clinic-bg rounded-[32px] border border-gray-100 flex flex-col gap-4">
+                    <p class="italic text-gray-600 font-serif text-lg leading-relaxed">
+                        "Our mission is to provide high-quality dental care in a comfortable and friendly environment, 
+                        ensuring every patient leaves with a confident smile."
+                    </p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-full overflow-hidden bg-gray-200">
+                            <img src="https://picsum.photos/seed/doc/100/100" alt="Dr. Sandeep Verma" referrerPolicy="no-referrer">
+                        </div>
+                        <div>
+                            <p class="font-bold text-clinic-primary">Dr. Sandeep Verma</p>
+                            <p class="text-xs uppercase tracking-widest text-gray-400 font-bold">Founder & Lead Dentist</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section-padding bg-clinic-bg">
+        <div class="max-w-7xl mx-auto flex flex-col gap-12">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-8">
+                <div class="flex flex-col gap-4">
+                    <span class="text-xs font-bold uppercase tracking-widest text-clinic-secondary">Our Expertise</span>
+                    <h2 class="text-5xl md:text-6xl font-serif font-bold text-clinic-primary leading-tight">
+                        Comprehensive <br>
+                        <span class="italic font-light text-clinic-secondary">Dental Services.</span>
+                    </h2>
+                </div>
+                <p class="text-lg text-gray-500 max-w-md leading-relaxed">
+                    We offer a wide range of modern dental treatments to keep your smile healthy and beautiful.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="bg-white p-10 rounded-[40px] border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 group">
+                    <div class="w-16 h-16 bg-clinic-primary/5 text-clinic-primary rounded-3xl flex items-center justify-center mb-8 group-hover:bg-clinic-primary group-hover:text-white transition-all duration-300">
+                        <i data-lucide="sparkles" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-clinic-primary mb-4">Dental Implants</h3>
+                    <p class="text-gray-500 leading-relaxed mb-8">Restore your smile with high-quality dental implants that look and feel natural.</p>
+                    <div class="flex flex-wrap gap-2 mb-8">
+                        <span class="text-[10px] uppercase tracking-widest font-bold text-gray-400 bg-gray-50 px-3 py-1 rounded-full">Permanent</span>
+                        <span class="text-[10px] uppercase tracking-widest font-bold text-gray-400 bg-gray-50 px-3 py-1 rounded-full">Natural Look</span>
+                    </div>
+                    <a href="tel:09816458110" class="inline-flex items-center gap-2 text-sm font-bold text-clinic-primary hover:text-clinic-secondary transition-colors">
+                        Learn More <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+                <!-- Service 2 -->
+                <div class="bg-white p-10 rounded-[40px] border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 group">
+                    <div class="w-16 h-16 bg-clinic-primary/5 text-clinic-primary rounded-3xl flex items-center justify-center mb-8 group-hover:bg-clinic-primary group-hover:text-white transition-all duration-300">
+                        <i data-lucide="microscope" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-clinic-primary mb-4">Flap Surgery</h3>
+                    <p class="text-gray-500 leading-relaxed mb-8">Specialized periodontal treatment for advanced gum disease and oral health.</p>
+                    <div class="flex flex-wrap gap-2 mb-8">
+                        <span class="text-[10px] uppercase tracking-widest font-bold text-gray-400 bg-gray-50 px-3 py-1 rounded-full">Specialized</span>
+                        <span class="text-[10px] uppercase tracking-widest font-bold text-gray-400 bg-gray-50 px-3 py-1 rounded-full">Gum Care</span>
+                    </div>
+                    <a href="tel:09816458110" class="inline-flex items-center gap-2 text-sm font-bold text-clinic-primary hover:text-clinic-secondary transition-colors">
+                        Learn More <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+                <!-- Service 3 -->
+                <div class="bg-white p-10 rounded-[40px] border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 group">
+                    <div class="w-16 h-16 bg-clinic-primary/5 text-clinic-primary rounded-3xl flex items-center justify-center mb-8 group-hover:bg-clinic-primary group-hover:text-white transition-all duration-300">
+                        <i data-lucide="zap" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-clinic-primary mb-4">Orthodontic Treatment</h3>
+                    <p class="text-gray-500 leading-relaxed mb-8">Straighten your teeth with modern braces and aligners for a perfect smile.</p>
+                    <div class="flex flex-wrap gap-2 mb-8">
+                        <span class="text-[10px] uppercase tracking-widest font-bold text-gray-400 bg-gray-50 px-3 py-1 rounded-full">Braces</span>
+                        <span class="text-[10px] uppercase tracking-widest font-bold text-gray-400 bg-gray-50 px-3 py-1 rounded-full">Aligners</span>
+                    </div>
+                    <a href="tel:09816458110" class="inline-flex items-center gap-2 text-sm font-bold text-clinic-primary hover:text-clinic-secondary transition-colors">
+                        Learn More <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+                <!-- Service 4 -->
+                <div class="bg-white p-10 rounded-[40px] border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 group">
+                    <div class="w-16 h-16 bg-clinic-primary/5 text-clinic-primary rounded-3xl flex items-center justify-center mb-8 group-hover:bg-clinic-primary group-hover:text-white transition-all duration-300">
+                        <i data-lucide="shield-check" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-clinic-primary mb-4">Tooth Extraction</h3>
+                    <p class="text-gray-500 leading-relaxed mb-8">Safe and painless tooth extraction procedures with gentle care.</p>
+                    <div class="flex flex-wrap gap-2 mb-8">
+                        <span class="text-[10px] uppercase tracking-widest font-bold text-gray-400 bg-gray-50 px-3 py-1 rounded-full">Safe</span>
+                        <span class="text-[10px] uppercase tracking-widest font-bold text-gray-400 bg-gray-50 px-3 py-1 rounded-full">Painless</span>
+                    </div>
+                    <a href="tel:09816458110" class="inline-flex items-center gap-2 text-sm font-bold text-clinic-primary hover:text-clinic-secondary transition-colors">
+                        Learn More <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+                <!-- Service 5 -->
+                <div class="bg-white p-10 rounded-[40px] border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 group">
+                    <div class="w-16 h-16 bg-clinic-primary/5 text-clinic-primary rounded-3xl flex items-center justify-center mb-8 group-hover:bg-clinic-primary group-hover:text-white transition-all duration-300">
+                        <i data-lucide="heart" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-clinic-primary mb-4">Traditional Dental Treatment</h3>
+                    <p class="text-gray-500 leading-relaxed mb-8">Comprehensive general dentistry including fillings, cleanings, and more.</p>
+                    <div class="flex flex-wrap gap-2 mb-8">
+                        <span class="text-[10px] uppercase tracking-widest font-bold text-gray-400 bg-gray-50 px-3 py-1 rounded-full">General</span>
+                        <span class="text-[10px] uppercase tracking-widest font-bold text-gray-400 bg-gray-50 px-3 py-1 rounded-full">Preventative</span>
+                    </div>
+                    <a href="tel:09816458110" class="inline-flex items-center gap-2 text-sm font-bold text-clinic-primary hover:text-clinic-secondary transition-colors">
+                        Learn More <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+                <!-- Service 6 -->
+                <div class="bg-white p-10 rounded-[40px] border border-gray-100 shadow-sm hover:shadow-xl hover:-translate-y-2 transition-all duration-300 group">
+                    <div class="w-16 h-16 bg-clinic-primary/5 text-clinic-primary rounded-3xl flex items-center justify-center mb-8 group-hover:bg-clinic-primary group-hover:text-white transition-all duration-300">
+                        <i data-lucide="microscope" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold text-clinic-primary mb-4">Modern Equipment</h3>
+                    <p class="text-gray-500 leading-relaxed mb-8">Equipped with state-of-the-art dental tools for precise and efficient care.</p>
+                    <div class="flex flex-wrap gap-2 mb-8">
+                        <span class="text-[10px] uppercase tracking-widest font-bold text-gray-400 bg-gray-50 px-3 py-1 rounded-full">Modern</span>
+                        <span class="text-[10px] uppercase tracking-widest font-bold text-gray-400 bg-gray-50 px-3 py-1 rounded-full">Precise</span>
+                    </div>
+                    <a href="tel:09816458110" class="inline-flex items-center gap-2 text-sm font-bold text-clinic-primary hover:text-clinic-secondary transition-colors">
+                        Learn More <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="section-padding bg-white overflow-hidden">
+        <div class="max-w-7xl mx-auto flex flex-col gap-16">
+            <div class="flex flex-col items-center text-center gap-6">
+                <div class="flex items-center gap-2 bg-clinic-accent/10 text-clinic-primary px-4 py-2 rounded-full text-sm font-bold tracking-widest uppercase">
+                    <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+                    4.9/5 Rating
+                </div>
+                <h2 class="text-5xl md:text-7xl font-serif font-bold text-clinic-primary leading-tight">
+                    What Our <br>
+                    <span class="italic font-light text-clinic-secondary">Patients Say.</span>
+                </h2>
+                <p class="text-lg text-gray-500 max-w-2xl leading-relaxed">
+                    We are proud to have served over 171+ patients with exceptional dental care in Mcleodganj.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-clinic-bg p-10 rounded-[40px] border border-gray-100 flex flex-col gap-8 relative overflow-hidden group">
+                    <i data-lucide="quote" class="absolute -top-4 -right-4 w-24 h-24 text-clinic-primary/5 group-hover:text-clinic-primary/10 transition-colors"></i>
+                    <div class="flex gap-1">
+                        <i data-lucide="star" class="w-4 h-4 fill-[#e9c46a] text-[#e9c46a]"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-[#e9c46a] text-[#e9c46a]"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-[#e9c46a] text-[#e9c46a]"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-[#e9c46a] text-[#e9c46a]"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-[#e9c46a] text-[#e9c46a]"></i>
+                    </div>
+                    <p class="text-xl font-serif font-medium text-clinic-primary leading-relaxed italic">
+                        "I had great experience with my root canal treatment and dental crowns."
+                    </p>
+                    <div class="flex items-center gap-4 mt-auto">
+                        <div class="w-12 h-12 rounded-full bg-clinic-primary/10 flex items-center justify-center text-clinic-primary font-bold">V</div>
+                        <div>
+                            <p class="font-bold text-clinic-primary">vrun Sharma</p>
+                            <p class="text-xs uppercase tracking-widest text-gray-400 font-bold">Verified Patient</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 2 -->
+                <div class="bg-clinic-bg p-10 rounded-[40px] border border-gray-100 flex flex-col gap-8 relative overflow-hidden group">
+                    <i data-lucide="quote" class="absolute -top-4 -right-4 w-24 h-24 text-clinic-primary/5 group-hover:text-clinic-primary/10 transition-colors"></i>
+                    <div class="flex gap-1">
+                        <i data-lucide="star" class="w-4 h-4 fill-[#e9c46a] text-[#e9c46a]"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-[#e9c46a] text-[#e9c46a]"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-[#e9c46a] text-[#e9c46a]"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-[#e9c46a] text-[#e9c46a]"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-[#e9c46a] text-[#e9c46a]"></i>
+                    </div>
+                    <p class="text-xl font-serif font-medium text-clinic-primary leading-relaxed italic">
+                        "Best thing was rest room was there."
+                    </p>
+                    <div class="flex items-center gap-4 mt-auto">
+                        <div class="w-12 h-12 rounded-full bg-clinic-primary/10 flex items-center justify-center text-clinic-primary font-bold">D</div>
+                        <div>
+                            <p class="font-bold text-clinic-primary">Do Yang</p>
+                            <p class="text-xs uppercase tracking-widest text-gray-400 font-bold">Verified Patient</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Review 3 -->
+                <div class="bg-clinic-bg p-10 rounded-[40px] border border-gray-100 flex flex-col gap-8 relative overflow-hidden group">
+                    <i data-lucide="quote" class="absolute -top-4 -right-4 w-24 h-24 text-clinic-primary/5 group-hover:text-clinic-primary/10 transition-colors"></i>
+                    <div class="flex gap-1">
+                        <i data-lucide="star" class="w-4 h-4 fill-[#e9c46a] text-[#e9c46a]"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-[#e9c46a] text-[#e9c46a]"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-[#e9c46a] text-[#e9c46a]"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-[#e9c46a] text-[#e9c46a]"></i>
+                        <i data-lucide="star" class="w-4 h-4 fill-[#e9c46a] text-[#e9c46a]"></i>
+                    </div>
+                    <p class="text-xl font-serif font-medium text-clinic-primary leading-relaxed italic">
+                        "Best service in the town"
+                    </p>
+                    <div class="flex items-center gap-4 mt-auto">
+                        <div class="w-12 h-12 rounded-full bg-clinic-primary/10 flex items-center justify-center text-clinic-primary font-bold">K</div>
+                        <div>
+                            <p class="font-bold text-clinic-primary">Kunchok Gyatso</p>
+                            <p class="text-xs uppercase tracking-widest text-gray-400 font-bold">Verified Patient</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col items-center gap-8 mt-12 p-12 bg-clinic-primary rounded-[40px] text-white text-center">
+                <div class="flex flex-col gap-2">
+                    <h3 class="text-3xl font-serif font-bold">Ready for a better smile?</h3>
+                    <p class="opacity-70">Join our community of happy patients today.</p>
+                </div>
+                <a href="tel:09816458110" class="bg-white text-clinic-primary px-10 py-4 rounded-full font-bold hover:scale-105 transition-transform shadow-xl">
+                    Call 098164 58110
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-clinic-primary text-white pt-24 pb-12 px-6 md:px-12 lg:px-24">
+        <div class="max-w-7xl mx-auto flex flex-col gap-20">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+                <div class="flex flex-col gap-6 lg:col-span-2">
+                    <div class="flex flex-col">
+                        <span class="text-3xl font-serif font-bold tracking-tight leading-tight">Maa Saraswati</span>
+                        <span class="text-sm uppercase tracking-widest opacity-60 font-medium">Dental Clinic</span>
+                    </div>
+                    <p class="text-lg opacity-70 max-w-md leading-relaxed">
+                        Providing world-class dental care in the heart of Mcleodganj. 
+                        Led by Dr. Sandeep Verma with 9+ years of experience and modern equipment.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-white/20 transition-colors"><i data-lucide="twitter" class="w-5 h-5"></i></a>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-8">
+                    <h4 class="text-xl font-serif font-bold">Contact Info</h4>
+                    <div class="flex flex-col gap-6">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0"><i data-lucide="map-pin" class="w-5 h-5"></i></div>
+                            <p class="opacity-70 leading-relaxed">Illiterati cafe, Jogiwara near, McLeod Ganj, Mcleodganj, <br> Himachal Pradesh 176215</p>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0"><i data-lucide="phone" class="w-5 h-5"></i></div>
+                            <p class="opacity-70 font-bold">098164 58110</p>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0"><i data-lucide="mail" class="w-5 h-5"></i></div>
+                            <p class="opacity-70">contact@maasaraswatidental.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col gap-8">
+                    <h4 class="text-xl font-serif font-bold">Working Hours</h4>
+                    <div class="flex flex-col gap-4">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center shrink-0"><i data-lucide="clock" class="w-5 h-5"></i></div>
+                            <div class="flex flex-col">
+                                <p class="font-bold">9:30 AM - 7:00 PM</p>
+                                <p class="text-xs opacity-50 uppercase tracking-widest font-bold">Sunday - Sunday</p>
+                            </div>
+                        </div>
+                        <div class="mt-4 p-4 bg-white/5 rounded-2xl border border-white/10">
+                            <p class="text-xs opacity-70 leading-relaxed italic">"The clinic is operational between 9:30am to 7pm every day. Please call ahead for appointments."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-12 border-t border-white/10 flex flex-col md:flex-row items-center justify-between gap-6">
+                <p class="text-sm opacity-50">© 2026 Maa Saraswati Dental Clinic. All rights reserved.</p>
+                <div class="flex gap-8 text-sm opacity-50">
+                    <a href="#" class="hover:opacity-100 transition-opacity">Privacy Policy</a>
+                    <a href="#" class="hover:opacity-100 transition-opacity">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // Mobile Menu Toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Close menu on scroll
+        window.addEventListener('scroll', () => {
+            if (!mobileMenu.classList.contains('hidden')) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+    </script>
+</body>
+</html>
+
